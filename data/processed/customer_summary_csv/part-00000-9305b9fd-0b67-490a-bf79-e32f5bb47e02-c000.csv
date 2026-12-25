@@ -1,0 +1,6 @@
+customer_id,name,city,segment,total_orders,total_items,total_revenue
+C002,Priya Nair,Mumbai,Corporate,2,3,22000.0
+C004,Sneha Iyer,Chennai,Home Office,1,2,3600.0
+C001,Aarav Sharma,Bengaluru,Consumer,2,3,3097.0
+C003,Rohan Verma,Delhi,Consumer,2,6,1399.0
+C005,Vikram Patel,Pune,Corporate,1,3,750.0

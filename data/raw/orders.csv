@@ -1,0 +1,12 @@
+order_id,customer_id,product,category,quantity,unit_price,order_date,status
+O1001,C001,Wireless Mouse,Electronics,2,799.0,2026-12-01,completed
+O1002,C002,Standing Desk,Furniture,1,15000.0,2026-12-02,completed
+O1003,C001,USB-C Hub,Electronics,1,1499.0,2026-12-03,completed
+O1004,C003,Notebook Pack,Stationery,5,120.0,2026-12-03,completed
+O1005,C004,Ergonomic Chair,Furniture,1,12500.0,2026-12-04,cancelled
+O1006,C002,Mechanical Keyboard,Electronics,2,3500.0,2026-12-05,completed
+O1007,C005,Desk Lamp,Furniture,,950.0,2026-12-06,completed
+O1008,C003,Wireless Mouse,Electronics,1,799.0,2026-12-07,completed
+O1008,C003,Wireless Mouse,Electronics,1,799.0,2026-12-07,completed
+O1009,C004,Monitor Stand,Furniture,2,1800.0,2026-12-08,completed
+O1010,C005,Pen Set,Stationery,3,250.0,2026-12-09,completed
